@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "moneda",
+  "version": "1.0.0",
+  "name": "Moneda",
+  "environment": "*",
+  "entrypoints": { "main": ["com.moneda.MonedaMod"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "26.4", "fabric-api": "*", "java": ">=25" }
+}
